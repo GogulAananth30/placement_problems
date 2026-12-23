@@ -1,7 +1,6 @@
+arr=list((input("Enter a number:").split()))
+k=int(input("Enter rotation:"))
 
-arr = [10, 20, 30, 40, 50]
-
-k = 3
-
-result=arr[-k:]+arr[:-k]
+result=arr[k:]+arr[:k]
 print(result)
+print(" ".join(result))
