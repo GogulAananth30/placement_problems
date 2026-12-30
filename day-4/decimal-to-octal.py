@@ -6,3 +6,11 @@ while num>0:
     octal=str(rem)+octal
     num=num//8
 print(octal)
+
+
+"""
+n = int(input().strip())
+print(oct(n))        # e.g., 0o12 for 10
+print(format(n, "o"))  # e.g., 12 for 10
+
+"""
