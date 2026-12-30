@@ -7,3 +7,5 @@ for i in range(1,len(a)):
     elif a[i]-buy>profit:
         profit=a[i]-buy
 print("Max Profit:",profit)
+
+ 
